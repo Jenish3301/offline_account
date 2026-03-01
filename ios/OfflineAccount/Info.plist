@@ -6,6 +6,11 @@
 	<true/>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>en</string>
+	<key>UIAppFonts</key>
+<array>
+  <string>MaterialIcons.ttf</string>
+  <string>MaterialCommunityIcons.ttf</string>
+</array>
 	<key>CFBundleDisplayName</key>
 	<string>OfflineAccount</string>
 	<key>CFBundleExecutable</key>
